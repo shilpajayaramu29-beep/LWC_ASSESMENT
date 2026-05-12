@@ -1,0 +1,38 @@
+<template>
+    <div class="slds-grid slds-wrap slds-gutters">
+
+        <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-4">
+            <lightning-combobox
+                label="Stage"
+                value={stage}
+                options={stageOptions}
+                onchange={handleStageChange}>
+            </lightning-combobox>
+        </div>
+
+        <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-4">
+            <lightning-input
+                type="date"
+                label="Start Date"
+                onchange={handleStartDate}>
+            </lightning-input>
+        </div>
+
+        <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-4">
+            <lightning-input
+                type="date"
+                label="End Date"
+                onchange={handleEndDate}>
+            </lightning-input>
+        </div>
+
+        <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-4 button-section">
+            <lightning-button
+                label="Apply Filters"
+                variant="brand"
+                onclick={publishFilters}>
+            </lightning-button>
+        </div>
+
+    </div>
+</template>
